@@ -335,6 +335,9 @@ Cada mapa se trata de forma independiente. El equipo que eligió un mapa se cons
 
 La condición de home para un mapa conlleva toda la ventaja del §2.3.a **para ese mapa**: el servidor en el que se juega y qué bando tomar primero. **El servidor se mueve con el mapa** — el equipo que eligió un mapa selecciona el servidor para él, de modo que el servidor puede diferir de un mapa a otro dentro de una serie. El §2.4 sigue rigiendo qué ubicaciones son elegibles para cada una de esas elecciones. ⚠️ **Excepción:** en un partido NA vs EU el servidor no sigue al mapa en absoluto — el §2.4.c otorga el servidor de cada mapa al equipo de NA, y el §2.4.e le otorga cada elección de bando.
 
+#### 2.3.c Equipo Local en Playoffs
+En la primera ronda de playoffs, el equipo con mejor siembra es el equipo **HOME**. En cada ronda posterior, es el equipo **HOME** el que viene de la posición superior del bracket, sin importar su siembra.
+
 ### 2.4 Selección de Servidor por Región
 
 #### 2.4.a NA vs NA — Selección de Servidor por el Equipo HOME
