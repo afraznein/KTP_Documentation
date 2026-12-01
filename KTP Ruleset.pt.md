@@ -334,6 +334,9 @@ Cada mapa é tratado de forma independente. O time que escolheu um mapa é consi
 
 A condição de home em um mapa carrega toda a vantagem do §2.3.a **naquele mapa**: o servidor em que ele é jogado e qual lado ocupar primeiro. **O servidor acompanha o mapa** — o time que escolheu um mapa seleciona o servidor para ele, de modo que o servidor pode diferir de um mapa para outro dentro de uma série. O §2.4 continua governando quais localizações são elegíveis para cada uma dessas escolhas. ⚠️ **Exceção:** em uma partida NA vs EU o servidor não acompanha o mapa de forma alguma — o §2.4.c dá o servidor de cada mapa ao time NA, e o §2.4.e lhe dá cada escolha de lado.
 
+#### 2.3.c Time da Casa nos Playoffs
+Na primeira rodada dos playoffs, o time com o melhor seed é o time **HOME**. Em cada rodada seguinte, é o time **HOME** o que vem da posição superior do chaveamento, independentemente do seu seed.
+
 ### 2.4 Seleção de Servidor por Região
 
 #### 2.4.a NA vs NA — Seleção de Servidor pelo Time Home

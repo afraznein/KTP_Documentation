@@ -325,6 +325,9 @@ Each map is treated independently. The team that picked a map is considered the 
 
 Home status for a map carries the full §2.3.a advantage **for that map**: the server it is played on and which side to join first. **The server moves with the map** — the team that picked a map selects the server for it, so the server may differ from one map to the next within a series. §2.4 still governs which locations are eligible for each of those choices. ⚠️ **Exception:** in an NA vs EU match the server does not follow the map at all — §2.4.c gives every map's server to the NA team, and §2.4.e gives it every side choice.
 
+#### 2.3.c Playoff Home Team
+In the first playoff round the higher seed is home. In every later round the team coming from the upper bracket slot is home, whatever its seed.
+
 ### 2.4 Server Selection by Region
 
 #### 2.4.a NA vs NA — Home Team Server Selection
