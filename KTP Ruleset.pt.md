@@ -1,7 +1,7 @@
 <!-- ktp-translation
 locale: pt
 source: KTP Ruleset.md
-source-sha256: 468fdb6148d923a4d26a6e36826b8ef948493b4e1804c9a8fa5cfc100b0535d1
+source-sha256: 94c09ce56ee231e15f0baa81395192880d31a2e6d22a3bb5576d474486d70fdd
 
 Records which revision of the English ruleset this translation was made from.
 ktpleague.gg re-checks it on every render and warns readers when it no longer
