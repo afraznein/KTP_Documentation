@@ -1,7 +1,7 @@
 <!-- ktp-translation
 locale: es
 source: KTP Ruleset.md
-source-sha256: 94c09ce56ee231e15f0baa81395192880d31a2e6d22a3bb5576d474486d70fdd
+source-sha256: 694887f3dea967160a83f9ec137b44121e162e7779a26bd2837b552799d578d9
 
 Records which revision of the English ruleset this translation was made from.
 ktpleague.gg re-checks it on every render and warns readers when it no longer
@@ -436,7 +436,7 @@ Los cambios de roster se solicitan en el sitio web de la liga (ktpleague.gg) en 
 | Cuándo | Capitán | Jugador que pide salir |
 |------|---------|------------------------|
 | **Registro abierto** | Edita el roster directamente; se notifica a los administradores qué cambió | Presenta una solicitud |
-| **Registro cerrado, antes del bloqueo** | Presenta una solicitud; el personal la revisa | Presenta una solicitud |
+| **Registro cerrado, antes del bloqueo** | Edita el roster directamente; se notifica a los administradores qué cambió | Presenta una solicitud |
 | **Después del bloqueo** | El formulario del capitán se cierra para las **incorporaciones** — consulta a un administrador. Una **baja** se aplica de inmediato | Sale de inmediato |
 
 Un jugador puede salir de un roster **en cualquier momento, antes o después del bloqueo**, desde la configuración de su propia cuenta, y un capitán puede dar de baja a un jugador en cualquier momento. **Una baja se aplica de inmediato.** No es una solicitud y no necesita aprobación: quitar a un jugador no suma a nadie y no puede generar ninguna ventaja competitiva, así que el bloqueo de roster no tiene nada que proteger frente a ella.
@@ -456,7 +456,7 @@ El mínimo lee el roster que un jugador **deja**, nunca aquel al que se une, y c
 
 > ⚠️ **Mientras los rosters están bloqueados, un jugador que se va no puede unirse a otro equipo por el resto de la temporada.** Las incorporaciones se rigen por la ventana de la Regla 2.7.1, y fuera de esa ventana no hay ninguna — un administrador todavía puede ubicarlo, pero nadie debería contar con ello. A un jugador que deja un equipo a mitad de temporada hay que decírselo antes de que actúe.
 
-Una **incorporación** sigue siendo una solicitud en todos los casos.
+Después del bloqueo, una **incorporación** es siempre una solicitud.
 
 Cada solicitud y cada decisión quedan registradas.
 
@@ -808,27 +808,29 @@ Los capitanes deben verificar la elegibilidad de los jugadores antes de que comi
 
 Los resultados se reportan en la página del partido en el sitio web de la liga (ktpleague.gg) dentro de **1 hora de finalizado el partido**. La obligación de reportar dentro de esa hora recae en el **capitán del equipo ganador**; cualquiera de los dos capitanes puede ingresar el resultado, y un capitán perdedor que lo ingrese primero cumple con la obligación.
 
-El reporte requiere la confirmación de ambos capitanes. Un capitán ingresa el resultado, el capitán **contrario** lo confirma, y el resultado queda registrado —y la tabla de posiciones se mueve— solo con esa confirmación. Un capitán no puede confirmar el reporte de su propio equipo.
+Un resultado queda registrado, y la tabla de posiciones se mueve, **en cuanto un capitán lo envía**. El capitán contrario no necesita confirmarlo antes. Un capitán no puede confirmar el reporte de su propio equipo.
 
 **Capitán que reporta:**
 
 - [ ] Ingresa el total final de puntos de cada equipo para el partido
 - [ ] Adjunta las capturas de pantalla del marcador de fin de ronda de ambas mitades — el formulario no se puede enviar sin las dos
-- [ ] Revisa el ganador que el sitio te muestra antes de enviar — un marcador invertido es el error común, y el otro capitán es la única persona que puede detectarlo
+- [ ] Revisa el ganador que el sitio te muestra antes de enviar — un marcador invertido es el error común
 
 **Capitán contrario:**
 
-- [ ] Confirma el resultado, o dispútalo con un motivo, **dentro de las 24 horas** de que se te pida
+- [ ] Revisa el resultado. Confírmalo, o dispútalo si está mal
 
-Un capitán que no esté de acuerdo con un resultado ingresado lo disputa en lugar de confirmarlo. Un resultado disputado nunca queda registrado; pasa al equipo de administradores junto con la versión de ambos capitanes.
+El capitán contrario puede disputar un resultado **hasta el final de la temporada regular**, y siempre durante al menos 24 horas después de enviado. Confirmar es opcional: cierra antes el plazo de disputa. El equipo que reportó puede retirar su propio reporte dentro del mismo plazo. Cerrado el plazo, el resultado queda tal como se reportó; solo un administrador puede cambiarlo.
 
-El deber de la hora es un asunto de **conducta** del capitán ganador, no una condición del resultado. Un resultado que el capitán contrario confirma dentro de sus 24 horas **es válido sin importar cuándo se haya ingresado**; un reporte tardío es un asunto del capitán, y nunca anula el resultado. Si **ninguno** de los dos capitanes ha ingresado un resultado 24 horas después del horario de inicio programado del partido (§5.3), el encuentro pasa al equipo de administradores para su resolución. Nada se otorga automáticamente.
+Una disputa saca el resultado de la tabla de posiciones y lo devuelve a los dos capitanes, que acuerdan los marcadores y reportan de nuevo. Cada disputa se publica también al equipo de administradores. Si un partido se disputa por **segunda** vez, el reporte de los capitanes se cierra para ese partido y un administrador decide el resultado.
+
+El deber de la hora es un asunto de **conducta** del capitán ganador, no una condición del resultado; un reporte tardío nunca lo anula. Si **ninguno** de los dos capitanes ha ingresado un resultado 24 horas después del horario de inicio programado del partido (§5.3), el encuentro pasa al equipo de administradores para su resolución. Nada se otorga automáticamente.
 
 Las capturas de pantalla del marcador de fin de ronda de ambas mitades se cargan **junto con** el reporte (Regla 5.1.a, Regla 5.1.b). El formulario no se puede enviar sin las dos, así que no se puede ingresar un resultado hasta que el capitán que reporta las tenga. Un resultado disputado se resuelve a partir del par cargado. Los capitanes igualmente conservan sus propias copias durante la temporada (Regla 4.3) y deben presentarlas cuando se les solicite.
 
-> **Nota:** Los resultados de las series de playoffs y los forfeits son registrados por los administradores, no mediante el reporte de los capitanes. Envía los marcadores de playoffs a un administrador cuando la serie termine. En playoffs, el deber de registrar el resultado es del **administrador**, y no corre ningún reloj de una hora sobre un capitán mientras haya un administrador presente. Los capitanes reportan **solo si no hay un administrador presente** cuando la serie termina — y entonces sí corre el reloj de una hora.
+> **Playoffs:** una serie de playoffs no se reporta a mano. Cuando se publican las estadísticas del partido, un capitán del equipo que las estadísticas señalan como ganador confirma la serie en la página del partido. Eso la registra, y no hay paso de disputa; un administrador igualmente puede corregirla. Si las estadísticas faltan o están incompletas, un administrador registra la serie. Los forfeits los registran los administradores.
 
-> **Si el sitio no puede recibir el reporte:** publícalo en el canal de marcadores designado del Discord de KTP dentro de esa misma hora y avísale a un administrador. Eso es un recurso alternativo ante una interrupción, no una segunda vía de reporte. Un resultado publicado ahí **sigue necesitando la confirmación del capitán contrario**, dentro de esas mismas 24 horas, antes de quedar registrado — Discord es un canal para reportar, no una segunda autoridad. La única excepción es que un administrador ingrese el resultado directamente, lo cual sustituye al reporte de los capitanes.
+> **Si el sitio no puede recibir el reporte:** publícalo en el canal de marcadores designado del Discord de KTP dentro de esa misma hora y avísale a un administrador. Eso es un recurso alternativo ante una interrupción, no una segunda vía de reporte. Un resultado publicado ahí queda registrado cuando un administrador lo ingresa.
 
 ### 5.7 Vetos de Mapas en Playoffs
 

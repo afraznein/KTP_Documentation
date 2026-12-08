@@ -426,7 +426,7 @@ Roster changes are requested on the league website (ktpleague.gg) under your acc
 | When | Captain | Player asking to leave |
 |------|---------|------------------------|
 | **Registration open** | Edits the roster directly; admins are notified of what changed | Files a request |
-| **Registration closed, before the lock** | Files a request; staff review it | Files a request |
+| **Registration closed, before the lock** | Edits the roster directly; admins are notified of what changed | Files a request |
 | **After the lock** | The captain's form closes for **additions** — ask an admin. A **drop** applies at once | Leaves at once |
 
 A player may leave a roster **at any time, before or after the lock**, from their own account settings, and a captain may drop a player at any time. **A drop applies immediately.** It is not a request and needs no approval: removing a player adds nobody and can create no competitive advantage, so the roster lock has nothing to protect against it.
@@ -446,7 +446,7 @@ The floor reads the roster a player **leaves**, never the one they join, and it 
 
 > ⚠️ **While rosters are locked, a player who leaves cannot join another team for the rest of the season.** Additions are governed by Rule 2.7.1's window, and outside that window there is none — an admin may still place them, but nobody should count on it. A player leaving a team mid-season should be told this before they act.
 
-An **addition** remains a request in every case.
+After the lock, an **addition** is always a request.
 
 Every request and every decision stays on the record.
 
@@ -798,27 +798,29 @@ Captains must verify player eligibility before match starts:
 
 Results are reported on the match page at the league website (ktpleague.gg) within **1 hour of match completion**. The obligation to report within the hour rests on the **winning team captain**; either captain may enter the result, and a losing captain who enters it first discharges it.
 
-Reporting is two-sided. One captain enters the result, the **opposing** captain confirms it, and the result is recorded — and the standings move — only on that confirmation. A captain cannot confirm their own team's report.
+A result is recorded, and the standings move, **as soon as one captain submits it**. The opposing captain does not need to confirm it first. A captain cannot confirm their own team's report.
 
 **Reporting captain:**
 
 - [ ] Enter each team's final point total for the match
 - [ ] Attach both halves' end-of-round scoreboard screenshots — the form will not submit without both
-- [ ] Check the winner the site names back to you before sending — a reversed score is the common mistake, and the other captain is the only person who can catch it
+- [ ] Check the winner the site names back to you before sending — a reversed score is the common mistake
 
 **Opposing captain:**
 
-- [ ] Confirm the result, or dispute it with a reason, **within 24 hours** of being asked to
+- [ ] Check the result. Confirm it, or dispute it if it is wrong
 
-A captain who disagrees with an entered result disputes it instead of confirming it. A disputed result is never recorded; it goes to the admin team with both captains' accounts of it.
+The opposing captain may dispute a result **until the end of the regular season**, and always for at least 24 hours after it was submitted. Confirming is optional: it closes the dispute window early. The reporting team may withdraw its own report within the same window. After the window closes the result stands as reported; only an admin can change it.
 
-The 1-hour duty is a **conduct** matter for the winning captain, not a condition of the result. A result the opposing captain confirms inside their 24 hours **stands whenever it was entered**; a late report is a matter for the captain, and never voids the result. If **neither** captain has entered a result 24 hours after the match's scheduled start (§5.3), the fixture goes to the admin team for adjudication. Nothing is awarded automatically.
+A dispute takes the result back out of the standings and goes back to the two captains, who agree the scores and report again. Every dispute is also posted to the admin team. If a match is disputed a **second** time, captain reporting closes on it and an admin decides the result.
+
+The 1-hour duty is a **conduct** matter for the winning captain, not a condition of the result; a late report never voids it. If **neither** captain has entered a result 24 hours after the match's scheduled start (§5.3), the fixture goes to the admin team for adjudication. Nothing is awarded automatically.
 
 Both halves' end-of-round scoreboard screenshots are uploaded **with** the report (Rule 5.1.a, Rule 5.1.b). The form does not submit without both, so a result cannot be entered until the reporting captain has them. A disputed result is settled from the uploaded pair. Captains still keep their own copies for the season (Rule 4.3) and must produce them on request.
 
-> **Note:** Playoff series results and forfeits are recorded by admins, not through captain reporting. Send playoff scores to an admin when the series is done. In playoffs the duty to record the result is the **admin's**, and no 1-hour clock runs on a captain while an admin is present. Captains report **only if no admin is present** when the series ends — and then the 1-hour clock applies.
+> **Playoffs:** a playoff series is not reported by hand. Once the match stats are published, a captain of the team the stats name as the winner confirms the series on the match page. That records it, and there is no dispute step; an admin can still correct it. If the stats are missing or incomplete, an admin records the series. Forfeits are recorded by admins.
 
-> **If the site cannot take the report:** post it in the designated KTP Discord scores channel within the same hour and tell an admin. That is a fallback for an outage, not a second reporting route. A result posted there **still needs the opposing captain's confirmation**, within the same 24 hours, before it is recorded — Discord is a channel for reporting, not a second authority. The one exception is an admin entering the result directly, which supersedes captain reporting.
+> **If the site cannot take the report:** post it in the designated KTP Discord scores channel within the same hour and tell an admin. That is a fallback for an outage, not a second reporting route. A result posted there is recorded when an admin enters it.
 
 ### 5.7 Playoff Map Vetoes
 
