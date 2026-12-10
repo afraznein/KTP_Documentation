@@ -1,7 +1,7 @@
 <!-- ktp-translation
 locale: es
 source: KTP Ruleset.md
-source-sha256: 694887f3dea967160a83f9ec137b44121e162e7779a26bd2837b552799d578d9
+source-sha256: 8250cc575a41497bfc5c792393f791730631b8e7ca979f6e92803cf92ce794fe
 
 Records which revision of the English ruleset this translation was made from.
 ktpleague.gg re-checks it on every render and warns readers when it no longer
@@ -408,6 +408,10 @@ El equipo HOME puede proponer una ubicación alternativa de servidor aprobada po
 Cuando un equipo norteamericano juega contra un equipo europeo (mayoría de jugadores de EU al este de UTC -2 según la Regla 2.1), el **equipo de NA siempre elige** en qué bando (Allies o Axis) jugar primero, **anulando la ventaja del equipo local definida en la Regla 2.3.a**. Esto compensa la ventaja de programación que los equipos de EU reciben por el horario predeterminado de partido más temprano.
 
 El equipo de NA también selecciona el servidor según el §2.4.c, de modo que en un partido NA vs EU **tanto el bando como el servidor quedan en manos del equipo de NA**, en cada mapa, sin importar qué equipo es HOME o eligió el mapa. Un equipo europeo no gana nada por ser HOME ni por elegir un mapa; lo que tiene en cambio es el horario de inicio predeterminado más temprano según el §2.2.b.
+
+#### 2.4.f Reserva del Servidor
+
+Un partido reservado reserva su servidor desde una hora antes del inicio hasta que termina el partido; durante ese tiempo no puede comenzar ningún 12-man en ese servidor, y un scrim solo puede comenzar allí con al menos un jugador de uno de los dos equipos del partido reservado. Los administradores pueden levantar la reserva.
 
 ### 2.5 Uso de Jugadores Suspendidos
 
