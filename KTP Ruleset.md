@@ -318,7 +318,7 @@ When one or both teams have majority EU players east of UTC -2, the default matc
 ### 2.3 Home Team Advantage
 
 #### 2.3.a Standard Matches
-The team listed on the schedule as the **HOME** team has the choice of server usage for both halves as well as the choice of which side (Allies or Axis) to join first.
+The team listed on the schedule as the **HOME** team has the choice of server usage for both halves as well as the choice of which side (Allies or Axis) to join first. Either captain may make the first server booking; HOME is notified and may move it (§2.4).
 
 #### 2.3.b Best-of-Three (BO3) Matches
 Each map is treated independently. The team that picked a map is considered the "home" team for that map.
@@ -329,6 +329,8 @@ Home status for a map carries the full §2.3.a advantage **for that map**: the s
 In the first playoff round the higher seed is home. In every later round the team coming from the upper bracket slot is home, whatever its seed.
 
 ### 2.4 Server Selection by Region
+
+The team that holds the server choice — HOME under §2.3.a, the team that picked the map under §2.3.b, or the NA team under §2.4.c — has the final say. Either captain may make the first server booking; that team is notified and may move it to another location allowed below.
 
 #### 2.4.a NA vs NA — Home Team Server Selection
 
@@ -433,7 +435,7 @@ Roster changes are requested on the league website (ktpleague.gg) under your acc
 | **Registration closed, before the lock** | Edits the roster directly; admins are notified of what changed | Files a request |
 | **After the lock** | The captain's form closes for **additions** — ask an admin. A **drop** applies at once | Leaves at once |
 
-A player may leave a roster **at any time, before or after the lock**, from their own account settings, and a captain may drop a player at any time. **A drop applies immediately.** It is not a request and needs no approval: removing a player adds nobody and can create no competitive advantage, so the roster lock has nothing to protect against it.
+Before the lock, a player who wants to leave files a request from their own account settings; after the lock, they leave at once. A captain may drop a player at any time. **A drop, and a player leaving after the lock, apply immediately.** Neither is a request or needs approval: removing a player adds nobody and can create no competitive advantage, so the roster lock has nothing to protect against either.
 
 A **transfer out** lowers the origin team's roster exactly as a drop does, and is treated as one here. Two departures are **held** rather than applied, for the same reason — each would leave the team unable to play:
 
@@ -551,7 +553,7 @@ Once a match has gone "live", no player is allowed to use spectator mode. **Spec
 
 ### 3.7 Filing Disputes
 
-Disputes must be filed by the team captain **within 24 hours** of match completion.
+A dispute is filed by the team captain and must include a short written reason. It may be filed **until the end of the regular season**, and always for at least 24 hours after the result was submitted — the same window as Rule 5.6.
 
 | Season Phase | Dispute Limit |
 |--------------|---------------|
@@ -814,7 +816,7 @@ A result is recorded, and the standings move, **as soon as one captain submits i
 
 - [ ] Check the result. Confirm it, or dispute it if it is wrong
 
-The opposing captain may dispute a result **until the end of the regular season**, and always for at least 24 hours after it was submitted. Confirming is optional: it closes the dispute window early. The reporting team may withdraw its own report within the same window. After the window closes the result stands as reported; only an admin can change it.
+The opposing captain may dispute a result, with a short written reason, **until the end of the regular season**, and always for at least 24 hours after it was submitted. Confirming is optional: it closes the dispute window early. The reporting team may withdraw its own report within the same window. After the window closes the result stands as reported; only an admin can change it.
 
 A dispute takes the result back out of the standings and goes back to the two captains, who agree the scores and report again. Every dispute is also posted to the admin team. If a match is disputed a **second** time, captain reporting closes on it and an admin decides the result.
 

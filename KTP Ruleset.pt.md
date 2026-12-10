@@ -1,7 +1,7 @@
 <!-- ktp-translation
 locale: pt
 source: KTP Ruleset.md
-source-sha256: 8250cc575a41497bfc5c792393f791730631b8e7ca979f6e92803cf92ce794fe
+source-sha256: b8a38aa2584347f45a19c4dceb201c539ec2e5d1d3f4dfe3d4136d473bddd0f9
 
 Records which revision of the English ruleset this translation was made from.
 ktpleague.gg re-checks it on every render and warns readers when it no longer
@@ -327,7 +327,7 @@ Quando um ou ambos os times tiverem maioria de jogadores da UE a leste de UTC -2
 ### 2.3 Vantagem do Time Home
 
 #### 2.3.a Partidas Padrão
-O time listado na tabela de jogos como time **HOME** tem a escolha do uso do servidor para ambos os tempos, bem como a escolha de qual lado (Allies ou Axis) ocupar primeiro.
+O time listado na tabela de jogos como time **HOME** tem a escolha do uso do servidor para ambos os tempos, bem como a escolha de qual lado (Allies ou Axis) ocupar primeiro. Qualquer um dos capitães pode fazer a primeira reserva do servidor; o time **HOME** é notificado e pode alterá-la (§2.4).
 
 #### 2.3.b Partidas de Melhor de Três (BO3)
 Cada mapa é tratado de forma independente. O time que escolheu um mapa é considerado o time "home" naquele mapa.
@@ -338,6 +338,8 @@ A condição de home em um mapa carrega toda a vantagem do §2.3.a **naquele map
 Na primeira rodada dos playoffs, o time com o melhor seed é o time **HOME**. Em cada rodada seguinte, é o time **HOME** o que vem da posição superior do chaveamento, independentemente do seu seed.
 
 ### 2.4 Seleção de Servidor por Região
+
+O time que detém a escolha do servidor — o time HOME pelo §2.3.a, o que escolheu o mapa pelo §2.3.b ou o time NA pelo §2.4.c — tem a palavra final. Qualquer um dos capitães pode fazer a primeira reserva do servidor; esse time é notificado e pode alterá-la para outra localização permitida abaixo.
 
 #### 2.4.a NA vs NA — Seleção de Servidor pelo Time Home
 
@@ -442,7 +444,7 @@ As alterações de roster são solicitadas no site da liga (ktpleague.gg), nas c
 | **Registro fechado, antes da trava** | Edita o roster diretamente; os administradores são notificados do que mudou | Registra uma solicitação |
 | **Após a trava** | O formulário do capitão é encerrado para **adições** — fale com um administrador. Uma **saída** se aplica de imediato | Sai de imediato |
 
-Um jogador pode sair de um roster **a qualquer momento, antes ou depois da trava**, pelas configurações da própria conta, e um capitão pode remover um jogador a qualquer momento. **Uma saída se aplica imediatamente.** Não é uma solicitação e não precisa de aprovação: remover um jogador não acrescenta ninguém e não pode criar vantagem competitiva alguma, portanto a trava de roster não tem nada a proteger contra ela.
+Antes da trava, um jogador que quer sair registra uma solicitação pelas configurações da própria conta; depois da trava, sai de imediato. Um capitão pode remover um jogador a qualquer momento. **Uma remoção, e a saída de um jogador depois da trava, se aplicam imediatamente.** Nenhuma delas é uma solicitação nem precisa de aprovação: remover um jogador não acrescenta ninguém e não pode criar vantagem competitiva alguma, portanto a trava de roster não tem nada a proteger contra elas.
 
 Uma **transferência de saída** reduz o roster do time de origem exatamente como uma saída, e aqui é tratada como tal. Duas saídas ficam **suspensas** em vez de aplicadas, pelo mesmo motivo — cada uma deixaria o time sem condições de jogar:
 
@@ -560,7 +562,7 @@ Uma vez que a partida tenha entrado em "live", nenhum jogador tem permissão par
 
 ### 3.7 Registro de Contestações
 
-As contestações devem ser registradas pelo capitão do time **dentro de 24 horas** do término da partida.
+Uma contestação é registrada pelo capitão do time e deve incluir um breve motivo por escrito. Pode ser registrada **até o fim da temporada regular**, e sempre por pelo menos 24 horas após o envio do resultado — o mesmo prazo da Regra 5.6.
 
 | Fase da Temporada | Limite de Contestações |
 |--------------|---------------|
@@ -823,7 +825,7 @@ Um resultado é registrado, e a classificação se move, **assim que um capitão
 
 - [ ] Confira o resultado. Confirme-o, ou conteste-o se estiver errado
 
-O capitão adversário pode contestar um resultado **até o fim da temporada regular**, e sempre por pelo menos 24 horas após o envio. Confirmar é opcional: encerra o prazo de contestação mais cedo. O time que reportou pode retirar o próprio reporte dentro do mesmo prazo. Encerrado o prazo, o resultado vale como foi reportado; só um administrador pode alterá-lo.
+O capitão adversário pode contestar um resultado, com um breve motivo por escrito, **até o fim da temporada regular**, e sempre por pelo menos 24 horas após o envio. Confirmar é opcional: encerra o prazo de contestação mais cedo. O time que reportou pode retirar o próprio reporte dentro do mesmo prazo. Encerrado o prazo, o resultado vale como foi reportado; só um administrador pode alterá-lo.
 
 Uma contestação tira o resultado da classificação e o devolve aos dois capitães, que acertam os placares e reportam de novo. Toda contestação também é enviada à equipe de administração. Se uma partida for contestada pela **segunda** vez, o reporte dos capitães é encerrado para ela e um administrador decide o resultado.
 

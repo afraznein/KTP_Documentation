@@ -1,7 +1,7 @@
 <!-- ktp-translation
 locale: es
 source: KTP Ruleset.md
-source-sha256: 8250cc575a41497bfc5c792393f791730631b8e7ca979f6e92803cf92ce794fe
+source-sha256: b8a38aa2584347f45a19c4dceb201c539ec2e5d1d3f4dfe3d4136d473bddd0f9
 
 Records which revision of the English ruleset this translation was made from.
 ktpleague.gg re-checks it on every render and warns readers when it no longer
@@ -328,7 +328,7 @@ Cuando uno o ambos equipos tienen mayoría de jugadores de EU al este de UTC -2,
 ### 2.3 Ventaja del Equipo Local
 
 #### 2.3.a Partidos Estándar
-El equipo listado en el calendario como equipo **HOME** tiene la elección del uso del servidor para ambas mitades, así como la elección de qué bando (Allies o Axis) tomar primero.
+El equipo listado en el calendario como equipo **HOME** tiene la elección del uso del servidor para ambas mitades, así como la elección de qué bando (Allies o Axis) tomar primero. Cualquiera de los dos capitanes puede hacer la primera reserva del servidor; se notifica al equipo **HOME**, que puede cambiarla (§2.4).
 
 #### 2.3.b Partidos al Mejor de Tres (BO3)
 Cada mapa se trata de forma independiente. El equipo que eligió un mapa se considera el equipo "home" para ese mapa.
@@ -339,6 +339,8 @@ La condición de home para un mapa conlleva toda la ventaja del §2.3.a **para e
 En la primera ronda de playoffs, el equipo con mejor siembra es el equipo **HOME**. En cada ronda posterior, es el equipo **HOME** el que viene de la posición superior del bracket, sin importar su siembra.
 
 ### 2.4 Selección de Servidor por Región
+
+El equipo que tiene la elección del servidor — el equipo HOME según el §2.3.a, el que eligió el mapa según el §2.3.b o el equipo de NA según el §2.4.c — tiene la última palabra. Cualquiera de los dos capitanes puede hacer la primera reserva del servidor; ese equipo recibe una notificación y puede cambiarla a otra ubicación permitida abajo.
 
 #### 2.4.a NA vs NA — Selección de Servidor por el Equipo HOME
 
@@ -443,7 +445,7 @@ Los cambios de roster se solicitan en el sitio web de la liga (ktpleague.gg) en 
 | **Registro cerrado, antes del bloqueo** | Edita el roster directamente; se notifica a los administradores qué cambió | Presenta una solicitud |
 | **Después del bloqueo** | El formulario del capitán se cierra para las **incorporaciones** — consulta a un administrador. Una **baja** se aplica de inmediato | Sale de inmediato |
 
-Un jugador puede salir de un roster **en cualquier momento, antes o después del bloqueo**, desde la configuración de su propia cuenta, y un capitán puede dar de baja a un jugador en cualquier momento. **Una baja se aplica de inmediato.** No es una solicitud y no necesita aprobación: quitar a un jugador no suma a nadie y no puede generar ninguna ventaja competitiva, así que el bloqueo de roster no tiene nada que proteger frente a ella.
+Antes del bloqueo, un jugador que quiere salir presenta una solicitud desde la configuración de su propia cuenta; después del bloqueo, sale de inmediato. Un capitán puede dar de baja a un jugador en cualquier momento. **Una baja, y la salida de un jugador después del bloqueo, se aplican de inmediato.** Ninguna es una solicitud ni necesita aprobación: quitar a un jugador no suma a nadie y no puede generar ninguna ventaja competitiva, así que el bloqueo de roster no tiene nada que proteger frente a ellas.
 
 Una **transferencia de salida** reduce el roster del equipo de origen exactamente como lo hace una baja, y aquí se trata como tal. Dos salidas quedan **en espera** en lugar de aplicarse, por la misma razón — cada una dejaría al equipo sin poder jugar:
 
@@ -561,7 +563,7 @@ Una vez que un partido está "en vivo", ningún jugador puede usar el modo espec
 
 ### 3.7 Presentación de Disputas
 
-Las disputas deben ser presentadas por el capitán del equipo **dentro de las 24 horas** de finalizado el partido.
+Una disputa la presenta el capitán del equipo y debe incluir un breve motivo por escrito. Puede presentarse **hasta el final de la temporada regular**, y siempre durante al menos 24 horas después de enviado el resultado — el mismo plazo de la Regla 5.6.
 
 | Fase de la Temporada | Límite de Disputas |
 |--------------|---------------|
@@ -824,7 +826,7 @@ Un resultado queda registrado, y la tabla de posiciones se mueve, **en cuanto un
 
 - [ ] Revisa el resultado. Confírmalo, o dispútalo si está mal
 
-El capitán contrario puede disputar un resultado **hasta el final de la temporada regular**, y siempre durante al menos 24 horas después de enviado. Confirmar es opcional: cierra antes el plazo de disputa. El equipo que reportó puede retirar su propio reporte dentro del mismo plazo. Cerrado el plazo, el resultado queda tal como se reportó; solo un administrador puede cambiarlo.
+El capitán contrario puede disputar un resultado, con un breve motivo por escrito, **hasta el final de la temporada regular**, y siempre durante al menos 24 horas después de enviado. Confirmar es opcional: cierra antes el plazo de disputa. El equipo que reportó puede retirar su propio reporte dentro del mismo plazo. Cerrado el plazo, el resultado queda tal como se reportó; solo un administrador puede cambiarlo.
 
 Una disputa saca el resultado de la tabla de posiciones y lo devuelve a los dos capitanes, que acuerdan los marcadores y reportan de nuevo. Cada disputa se publica también al equipo de administradores. Si un partido se disputa por **segunda** vez, el reporte de los capitanes se cierra para ese partido y un administrador decide el resultado.
 
