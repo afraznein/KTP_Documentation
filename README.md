@@ -38,7 +38,7 @@ language.
 ## Quick Links
 
 - **Discord:** Join the KTP Discord for scheduling, announcements, and support
-- **Disputes:** File disputes within 24 hours of match completion via the KTP Discord
+- **Disputes:** File disputes with a short written reason until the end of the regular season (Rule 3.7, Rule 5.6)
 - **Server Configs:** Contact KTP Admins (Jrod/Nein) for server configuration
 
 ---
