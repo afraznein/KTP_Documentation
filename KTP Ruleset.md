@@ -401,6 +401,10 @@ When a North American team plays against a European team (majority EU players ea
 
 The NA team also selects the server under §2.4.c, so in an NA vs EU match **both the side and the server sit with the NA team**, on every map, regardless of which team is HOME or picked the map. A European team gains neither by being HOME nor by picking a map; what it holds instead is the earlier default kickoff time under §2.2.b.
 
+#### 2.4.f Server Reservation
+
+A booked match reserves its server from one hour before kickoff until the match ends; during that time no 12-man may start on that server, and a scrim may start there only with at least one player from one of the two booked teams. Admins may lift the reservation.
+
 ### 2.5 Use of Suspended Players
 
 Teams may not roster or play any individuals who are suspended by KTP. Violations result in:

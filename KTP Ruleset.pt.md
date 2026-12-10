@@ -1,7 +1,7 @@
 <!-- ktp-translation
 locale: pt
 source: KTP Ruleset.md
-source-sha256: 0fbbb394c3f69f49d4de175a27247a3d273d84d889e0ef43ca3f751e80cf4dc1
+source-sha256: b8a38aa2584347f45a19c4dceb201c539ec2e5d1d3f4dfe3d4136d473bddd0f9
 
 Records which revision of the English ruleset this translation was made from.
 ktpleague.gg re-checks it on every render and warns readers when it no longer
@@ -409,6 +409,10 @@ O time HOME pode propor uma localização alternativa de servidor aprovado pela 
 Quando um time norte-americano joga contra um time europeu (maioria de jogadores da UE a leste de UTC -2 conforme a Regra 2.1), **o time NA sempre escolhe** em qual lado (Allies ou Axis) jogará primeiro, **sobrepondo-se à vantagem do time home definida na Regra 2.3.a**. Isso compensa a vantagem de agendamento que os times da UE recebem do horário padrão de partida mais cedo.
 
 O time NA também seleciona o servidor conforme o §2.4.c, de modo que em uma partida NA vs EU **tanto o lado quanto o servidor ficam com o time NA**, em cada mapa, independentemente de qual time é HOME ou escolheu o mapa. Um time europeu não ganha nada por ser HOME nem por escolher um mapa; o que ele tem em troca é o horário de início padrão mais cedo, conforme o §2.2.b.
+
+#### 2.4.f Reserva do Servidor
+
+Uma partida agendada reserva o seu servidor desde uma hora antes do início até o fim da partida; durante esse período nenhum 12-man pode começar nesse servidor, e um scrim só pode começar ali com pelo menos um jogador de um dos dois times da partida agendada. Os administradores podem liberar a reserva.
 
 ### 2.5 Uso de Jogadores Suspensos
 
