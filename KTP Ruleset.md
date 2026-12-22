@@ -531,6 +531,8 @@ Cheating includes (but is not limited to):
 
 ### 3.5 Allowed & Prohibited Game Files
 
+Official matches must be played on the Steam release of Day of Defeat. Other game clients or engines are not allowed unless the league approves them.
+
 Only default game files may be used, with these exceptions:
 
 #### Permitted Modifications:
