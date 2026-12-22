@@ -139,12 +139,23 @@ jobs:
               | grep -E '^[+-]#{1,6} ' | grep -v '^[+-][+-]' | head -40 || true)"
             stat="$(git diff --stat "$BEFORE" "$AFTER" -- "$src")"
 
+            # Must match how ktpleague.gg hashes the English: a plain sha256sum of the
+            # file differs, and readers are then told a current translation is stale.
+            stamp="$(git show "$AFTER:$src" \
+              | perl -0777 -pe 's/^\xEF\xBB\xBF//; s/\r\n/\n/g; s/\s+\z//' \
+              | sha256sum | cut -d' ' -f1)"
+
             {
               echo "\`$src\` changed on \`main\`, so its translations are now stale."
               echo
               echo "**Owed:** bring \`$stem.es.md\` and \`$stem.pt.md\` up to date (create them if they"
               echo "do not exist yet), and refresh the \`source-sha256\` in each file's"
-              echo "\`ktp-translation\` header."
+              echo "\`ktp-translation\` header. For this revision the value is:"
+              echo
+              echo "\`$stamp\`"
+              echo
+              echo "Do not use a plain \`sha256sum\` of the file: it gives a different value. If"
+              echo "\`$src\` has changed again since, recompute with the command in the README."
               echo
               echo "**Reviewer:** chi (KTP Admin)."
               echo

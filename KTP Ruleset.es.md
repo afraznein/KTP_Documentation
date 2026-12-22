@@ -1,7 +1,7 @@
 <!-- ktp-translation
 locale: es
 source: KTP Ruleset.md
-source-sha256: b8a38aa2584347f45a19c4dceb201c539ec2e5d1d3f4dfe3d4136d473bddd0f9
+source-sha256: ded644e53ffb7ab6e1467b15bc3be278a9b967381c9ddc348c306de76481808c
 
 Records which revision of the English ruleset this translation was made from.
 ktpleague.gg re-checks it on every render and warns readers when it no longer
@@ -540,6 +540,8 @@ Hacer trampa incluye (entre otras cosas):
 - Multiplicación de inputs — modos "Snap Tap" / cancelación por nulo SOCD, "Rapid Fire" / Turbo (auto-repetición), o cualquier bind, script o función de dispositivo que produzca más de un input a partir de una sola actuación física, acelere el disparo o eluda la estamina (ver Regla 4.6)
 
 ### 3.5 Archivos de Juego Permitidos y Prohibidos
+
+Los partidos oficiales deben jugarse en la versión de Steam de Day of Defeat. No se permiten otros clientes ni motores de juego, a menos que la liga los apruebe.
 
 Solo pueden usarse los archivos de juego por defecto, con estas excepciones:
 
