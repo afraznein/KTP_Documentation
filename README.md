@@ -28,10 +28,20 @@ it was made from. ktpleague.gg re-checks that on every render and warns readers 
 matches, so a translation that falls behind says so rather than quietly stating a superseded rule.
 
 **When you change `KTP Ruleset.md`:** update both translations and refresh the `source-sha256` in
-each. A workflow opens a tracking issue on every push to `main` that touches the English ruleset, so
-the debt is recorded even when nobody remembers. Rule numbers (`2.7`, `§1.13`, `3.9.a`) are
+each (see below). A workflow opens a tracking issue on every push to `main` that touches the English
+ruleset, so the debt is recorded even when nobody remembers. Rule numbers (`2.7`, `§1.13`, `3.9.a`) are
 deliberately **not** translated — they are the citation anchors, and must stay identical in every
 language.
+
+**Computing `source-sha256`:** the site ignores line endings and trailing blank space, so a plain
+`sha256sum` of the file gives the wrong value and readers are told a current translation is out of
+date. Once the English change is on `main`, run `git fetch`, then:
+
+```bash
+git show 'origin/main:KTP Ruleset.md' | perl -0777 -pe 's/^\xEF\xBB\xBF//; s/\r\n/\n/g; s/\s+\z//' | sha256sum
+```
+
+The Cvar List translations use the same method, with `KTP Cvar List.md` in the command.
 
 ---
 

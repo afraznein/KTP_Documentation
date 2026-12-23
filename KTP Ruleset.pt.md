@@ -1,7 +1,7 @@
 <!-- ktp-translation
 locale: pt
 source: KTP Ruleset.md
-source-sha256: b8a38aa2584347f45a19c4dceb201c539ec2e5d1d3f4dfe3d4136d473bddd0f9
+source-sha256: ded644e53ffb7ab6e1467b15bc3be278a9b967381c9ddc348c306de76481808c
 
 Records which revision of the English ruleset this translation was made from.
 ktpleague.gg re-checks it on every render and warns readers when it no longer
@@ -539,6 +539,8 @@ Trapaça inclui (mas não se limita a):
 - Multiplicação de input — modos "Snap Tap" / null-cancel SOCD, "Rapid Fire" / Turbo (repetição automática), ou qualquer bind, script ou recurso de dispositivo que produza mais de um input a partir de um único acionamento físico, acelere o disparo ou contorne o stamina (ver Regra 4.6)
 
 ### 3.5 Arquivos de Jogo Permitidos e Proibidos
+
+As partidas oficiais devem ser jogadas na versão Steam do Day of Defeat. Outros clientes ou motores de jogo não são permitidos, a menos que a liga os aprove.
 
 Somente os arquivos padrão do jogo podem ser usados, com estas exceções:
 
