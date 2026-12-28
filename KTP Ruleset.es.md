@@ -1,7 +1,7 @@
 <!-- ktp-translation
 locale: es
 source: KTP Ruleset.md
-source-sha256: ded644e53ffb7ab6e1467b15bc3be278a9b967381c9ddc348c306de76481808c
+source-sha256: 398aba2a5ec929a3741426938537c2e32037ce0afd08f143aa9837bb2b66f2f0
 
 Records which revision of the English ruleset this translation was made from.
 ktpleague.gg re-checks it on every render and warns readers when it no longer
@@ -100,7 +100,7 @@ La mitad debe reiniciarse por completo desde el principio (marcador 0-0)
 
 ### 1.8 Pausas Técnicas (Período de Prueba)
 
-Cada equipo recibe 5 minutos de tiempo de pausa técnica por juego (tiempo reglamentario) para atender problemas técnicos legítimos. El tiempo de pausa reglamentario no utilizado NO se traslada al tiempo extra. Cada período de tiempo extra otorga 5 minutos nuevos de tiempo de pausa por equipo. En series al mejor de tres, cada equipo recibe 5 minutos por cada juego individual.
+Cada equipo recibe 5 minutos de tiempo de pausa técnica por juego (tiempo reglamentario) para atender problemas técnicos legítimos. El tiempo de pausa reglamentario no utilizado NO se traslada al tiempo extra. El tiempo extra en su conjunto otorga a cada equipo 5 minutos nuevos de tiempo de pausa, una sola vez, que se trasladan de una ronda de tiempo extra a la siguiente; no se renuevan en cada ronda. En series al mejor de tres, cada equipo recibe 5 minutos por cada juego individual.
 
 #### 1.8.a Mecánica de las Pausas
 
@@ -834,7 +834,7 @@ Una disputa saca el resultado de la tabla de posiciones y lo devuelve a los dos 
 
 El deber de la hora es un asunto de **conducta** del capitán ganador, no una condición del resultado; un reporte tardío nunca lo anula. Si **ninguno** de los dos capitanes ha ingresado un resultado 24 horas después del horario de inicio programado del partido (§5.3), el encuentro pasa al equipo de administradores para su resolución. Nada se otorga automáticamente.
 
-Las capturas de pantalla del marcador de fin de ronda de ambas mitades se cargan **junto con** el reporte (Regla 5.1.a, Regla 5.1.b). El formulario no se puede enviar sin las dos, así que no se puede ingresar un resultado hasta que el capitán que reporta las tenga. Un resultado disputado se resuelve a partir del par cargado. Los capitanes igualmente conservan sus propias copias durante la temporada (Regla 4.3) y deben presentarlas cuando se les solicite.
+Las capturas de pantalla del marcador de fin de ronda de ambas mitades se cargan **junto con** el reporte (Regla 5.1.a). El formulario no se puede enviar sin las dos, así que no se puede ingresar un resultado hasta que el capitán que reporta las tenga. Un resultado disputado se resuelve a partir del par cargado. Los capitanes igualmente conservan sus propias copias durante la temporada (Regla 4.3) y deben presentarlas cuando se les solicite.
 
 > **Playoffs:** una serie de playoffs no se reporta a mano. Cuando se publican las estadísticas del partido, un capitán del equipo que las estadísticas señalan como ganador confirma la serie en la página del partido. Eso la registra, y no hay paso de disputa; un administrador igualmente puede corregirla. Si las estadísticas faltan o están incompletas, un administrador registra la serie. Los forfeits los registran los administradores.
 
