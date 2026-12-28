@@ -90,7 +90,7 @@ The half must be fully restarted from the beginning (score 0-0)
 
 ### 1.8 Technical Pauses (Trial Period)
 
-Each team receives 5 minutes of technical pause time per game (regulation) to address legitimate technical issues. Unused regulation pause time does NOT carry into overtime. Each overtime period provides a fresh 5 minutes of pause time per team. In best-of-three series, each team receives 5 minutes per individual game.
+Each team receives 5 minutes of technical pause time per game (regulation) to address legitimate technical issues. Unused regulation pause time does NOT carry into overtime. Overtime as a whole gives each team one fresh 5 minutes of pause time, carried across all of its rounds; it does not refill for each round. In best-of-three series, each team receives 5 minutes per individual game.
 
 #### 1.8.a Pause Mechanics
 
@@ -824,7 +824,7 @@ A dispute takes the result back out of the standings and goes back to the two ca
 
 The 1-hour duty is a **conduct** matter for the winning captain, not a condition of the result; a late report never voids it. If **neither** captain has entered a result 24 hours after the match's scheduled start (§5.3), the fixture goes to the admin team for adjudication. Nothing is awarded automatically.
 
-Both halves' end-of-round scoreboard screenshots are uploaded **with** the report (Rule 5.1.a, Rule 5.1.b). The form does not submit without both, so a result cannot be entered until the reporting captain has them. A disputed result is settled from the uploaded pair. Captains still keep their own copies for the season (Rule 4.3) and must produce them on request.
+Both halves' end-of-round scoreboard screenshots are uploaded **with** the report (Rule 5.1.a). The form does not submit without both, so a result cannot be entered until the reporting captain has them. A disputed result is settled from the uploaded pair. Captains still keep their own copies for the season (Rule 4.3) and must produce them on request.
 
 > **Playoffs:** a playoff series is not reported by hand. Once the match stats are published, a captain of the team the stats name as the winner confirms the series on the match page. That records it, and there is no dispute step; an admin can still correct it. If the stats are missing or incomplete, an admin records the series. Forfeits are recorded by admins.
 

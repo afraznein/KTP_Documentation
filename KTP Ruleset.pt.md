@@ -1,7 +1,7 @@
 <!-- ktp-translation
 locale: pt
 source: KTP Ruleset.md
-source-sha256: ded644e53ffb7ab6e1467b15bc3be278a9b967381c9ddc348c306de76481808c
+source-sha256: 398aba2a5ec929a3741426938537c2e32037ce0afd08f143aa9837bb2b66f2f0
 
 Records which revision of the English ruleset this translation was made from.
 ktpleague.gg re-checks it on every render and warns readers when it no longer
@@ -100,7 +100,7 @@ O tempo deve ser integralmente reiniciado desde o início (placar 0-0)
 
 ### 1.8 Pausas Técnicas (Período de Teste)
 
-Cada time recebe 5 minutos de tempo de pausa técnica por jogo (tempo regulamentar) para resolver problemas técnicos legítimos. O tempo de pausa regulamentar não utilizado NÃO é transferido para a prorrogação. Cada período de prorrogação oferece 5 minutos novos de tempo de pausa por time. Em séries de melhor de três, cada time recebe 5 minutos por jogo individual.
+Cada time recebe 5 minutos de tempo de pausa técnica por jogo (tempo regulamentar) para resolver problemas técnicos legítimos. O tempo de pausa regulamentar não utilizado NÃO é transferido para a prorrogação. A prorrogação como um todo dá a cada time 5 minutos novos de tempo de pausa, uma única vez, que são transferidos de um round de prorrogação para o seguinte; eles não são renovados a cada round. Em séries de melhor de três, cada time recebe 5 minutos por jogo individual.
 
 #### 1.8.a Mecânica das Pausas
 
@@ -833,7 +833,7 @@ Uma contestação tira o resultado da classificação e o devolve aos dois capit
 
 O dever de uma hora é uma questão de **conduta** do capitão vencedor, não uma condição do resultado; um reporte atrasado nunca o anula. Se **nenhum** dos capitães tiver inserido um resultado 24 horas após o horário de início agendado da partida (§5.3), o confronto vai para a equipe de administração para julgamento. Nada é concedido automaticamente.
 
-As capturas de tela do placar de fim de round de ambos os tempos são enviadas **junto com** o reporte (Regra 5.1.a, Regra 5.1.b). O formulário não é enviado sem as duas, então um resultado não pode ser inserido até que o capitão que reporta as tenha. Um resultado contestado é resolvido a partir do par enviado. Os capitães ainda guardam suas próprias cópias pela temporada (Regra 4.3) e devem apresentá-las mediante solicitação.
+As capturas de tela do placar de fim de round de ambos os tempos são enviadas **junto com** o reporte (Regra 5.1.a). O formulário não é enviado sem as duas, então um resultado não pode ser inserido até que o capitão que reporta as tenha. Um resultado contestado é resolvido a partir do par enviado. Os capitães ainda guardam suas próprias cópias pela temporada (Regra 4.3) e devem apresentá-las mediante solicitação.
 
 > **Playoffs:** uma série de playoff não é reportada à mão. Quando as estatísticas da partida são publicadas, um capitão do time que as estatísticas apontam como vencedor confirma a série na página da partida. Isso a registra, e não há etapa de contestação; um administrador ainda pode corrigi-la. Se as estatísticas estiverem faltando ou incompletas, um administrador registra a série. Os W.O. são registrados pelos administradores.
 
