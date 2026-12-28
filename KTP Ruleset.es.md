@@ -1,7 +1,7 @@
 <!-- ktp-translation
 locale: es
 source: KTP Ruleset.md
-source-sha256: 398aba2a5ec929a3741426938537c2e32037ce0afd08f143aa9837bb2b66f2f0
+source-sha256: 6c6c6f51edeeb5030cfcd2139a621d545da6416ee796976b1f24954264d1d555
 
 Records which revision of the English ruleset this translation was made from.
 ktpleague.gg re-checks it on every render and warns readers when it no longer
@@ -321,9 +321,11 @@ Cuatro es la mayoría de los **seis** que un equipo pone en cancha (§2.10), que
 Domingo a las 9:00 PM hora del Este (EST).
 
 #### 2.2.b Horario Predeterminado Internacional
-Cuando uno o ambos equipos tienen mayoría de jugadores de EU al este de UTC -2, el horario predeterminado del partido es el domingo a las 3:00 PM EST.
+Cuando uno o ambos equipos son europeos (cuatro o más jugadores de EU inscritos en el roster y ubicados al este de UTC -2), el horario predeterminado del partido es el domingo a las 3:00 PM EST.
 
 > Los horarios pueden ajustarse por el horario de verano.
+
+Un equipo Internacional que combina jugadores de EU y de SA, con menos de cuatro de esos jugadores de EU, se trata como un equipo sudamericano: conserva el horario predeterminado estándar (§2.2.a) y se le aplica el §2.4.d.
 
 ### 2.3 Ventaja del Equipo Local
 
@@ -360,7 +362,7 @@ El equipo HOME puede proponer una ubicación alternativa de servidor aprobada po
 
 #### 2.4.b Internacional vs Internacional
 
-Para partidos entre equipos Internacionales (mayoría de jugadores de EU/SA según la Regla 2.1), el equipo **HOME** selecciona la ubicación del servidor de juego entre las siguientes ubicaciones aprobadas por KTP:
+Para partidos entre equipos Internacionales (cuatro o más jugadores inscritos en el roster radicados fuera de Norteamérica, según la Regla 2.1), el equipo **HOME** selecciona la ubicación del servidor de juego entre las siguientes ubicaciones aprobadas por KTP:
 
 | Ubicación | Estado |
 |----------|--------|
@@ -373,7 +375,7 @@ El equipo HOME puede proponer una ubicación alternativa de servidor aprobada po
 
 #### 2.4.c NA vs EU — Selección de Servidor
 
-Para partidos entre un equipo norteamericano y un equipo europeo (mayoría de jugadores de EU al este de UTC -2 según la Regla 2.1), el **equipo de NA** selecciona la ubicación del servidor de juego entre las siguientes ubicaciones aprobadas por KTP, con prioridad para New York. **Esto anula la elección de servidor del equipo HOME según el §2.3.a, y la elección de servidor por mapa según el §2.3.b** — el equipo de NA selecciona para cada mapa de la serie, sin importar qué equipo lo eligió. Junto con la elección de bando del §2.4.e, compensa el horario de inicio predeterminado más temprano que el §2.2.b concede al equipo europeo:
+Para partidos entre un equipo norteamericano y un equipo europeo (cuatro o más jugadores de EU inscritos en el roster y ubicados al este de UTC -2, según la Regla 2.2.b), el **equipo de NA** selecciona la ubicación del servidor de juego entre las siguientes ubicaciones aprobadas por KTP, con prioridad para New York. **Esto anula la elección de servidor del equipo HOME según el §2.3.a, y la elección de servidor por mapa según el §2.3.b** — el equipo de NA selecciona para cada mapa de la serie, sin importar qué equipo lo eligió. Junto con la elección de bando del §2.4.e, compensa el horario de inicio predeterminado más temprano que el §2.2.b concede al equipo europeo:
 
 | Ubicación | Estado |
 |----------|--------|
@@ -390,7 +392,7 @@ El equipo de NA puede proponer una ubicación alternativa de servidor aprobada p
 
 #### 2.4.d NA vs SA — Selección de Servidor
 
-Para partidos entre un equipo norteamericano y un equipo sudamericano (mayoría de jugadores de SA al oeste de UTC -2), el equipo **HOME** selecciona la ubicación del servidor de juego entre las siguientes ubicaciones aprobadas por KTP:
+Para partidos entre un equipo norteamericano y un equipo sudamericano (mayoría de jugadores de SA al oeste de UTC -2, o un equipo mixto según el §2.2.b), el equipo **HOME** selecciona la ubicación del servidor de juego entre las siguientes ubicaciones aprobadas por KTP:
 
 | Ubicación | Estado |
 |----------|--------|
@@ -399,7 +401,7 @@ Para partidos entre un equipo norteamericano y un equipo sudamericano (mayoría 
 
 Estas ubicaciones ofrecen una latencia de compromiso razonable para las conexiones sudamericanas.
 
-Aquí selecciona el equipo **HOME**, a diferencia del §2.4.c. Eso es deliberado: la elección de servidor y de bando que el §2.4.c/§2.4.e dan al equipo de NA existe para compensar el **horario de inicio más temprano**, y un equipo sudamericano no recibe ninguno — el horario predeterminado de las 3:00 PM del §2.2.b es solo para equipos con mayoría de EU al este de UTC -2. Un equipo sudamericano es Internacional según el §2.1 y aun así juega en el horario estándar, así que no hay nada que compensar.
+Aquí selecciona el equipo **HOME**, a diferencia del §2.4.c. Eso es deliberado: la elección de servidor y de bando que el §2.4.c/§2.4.e dan al equipo de NA existe para compensar el **horario de inicio más temprano**, y un equipo sudamericano no recibe ninguno — el horario predeterminado de las 3:00 PM del §2.2.b es solo para equipos europeos. Un equipo sudamericano es Internacional según el §2.1 y aun así juega en el horario estándar, así que no hay nada que compensar.
 
 El equipo HOME puede proponer una ubicación alternativa de servidor aprobada por KTP que no esté listada arriba. La ubicación alternativa requiere la aprobación del capitán del equipo contrario. Si el capitán contrario no la aprueba, el equipo HOME debe elegir entre las ubicaciones estándar listadas arriba.
 
@@ -407,7 +409,7 @@ El equipo HOME puede proponer una ubicación alternativa de servidor aprobada po
 
 #### 2.4.e Selección de Bando para NA vs EU
 
-Cuando un equipo norteamericano juega contra un equipo europeo (mayoría de jugadores de EU al este de UTC -2 según la Regla 2.1), el **equipo de NA siempre elige** en qué bando (Allies o Axis) jugar primero, **anulando la ventaja del equipo local definida en la Regla 2.3.a**. Esto compensa la ventaja de programación que los equipos de EU reciben por el horario predeterminado de partido más temprano.
+Cuando un equipo norteamericano juega contra un equipo europeo (cuatro o más jugadores de EU inscritos en el roster y ubicados al este de UTC -2, según la Regla 2.2.b), el **equipo de NA siempre elige** en qué bando (Allies o Axis) jugar primero, **anulando la ventaja del equipo local definida en la Regla 2.3.a**. Esto compensa la ventaja de programación que los equipos de EU reciben por el horario predeterminado de partido más temprano.
 
 El equipo de NA también selecciona el servidor según el §2.4.c, de modo que en un partido NA vs EU **tanto el bando como el servidor quedan en manos del equipo de NA**, en cada mapa, sin importar qué equipo es HOME o eligió el mapa. Un equipo europeo no gana nada por ser HOME ni por elegir un mapa; lo que tiene en cambio es el horario de inicio predeterminado más temprano según el §2.2.b.
 

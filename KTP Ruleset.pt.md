@@ -1,7 +1,7 @@
 <!-- ktp-translation
 locale: pt
 source: KTP Ruleset.md
-source-sha256: 398aba2a5ec929a3741426938537c2e32037ce0afd08f143aa9837bb2b66f2f0
+source-sha256: 6c6c6f51edeeb5030cfcd2139a621d545da6416ee796976b1f24954264d1d555
 
 Records which revision of the English ruleset this translation was made from.
 ktpleague.gg re-checks it on every render and warns readers when it no longer
@@ -320,9 +320,11 @@ Quatro é a maioria dos **seis** que um time escala (§2.10), que é de onde vem
 Domingo às 21h00, horário do Leste (EST).
 
 #### 2.2.b Horário Padrão Internacional
-Quando um ou ambos os times tiverem maioria de jogadores da UE a leste de UTC -2, o horário padrão da partida é domingo às 15h00 EST.
+Quando um ou ambos os times forem europeus (quatro ou mais jogadores da UE no roster localizados a leste de UTC -2), o horário padrão da partida é domingo às 15h00 EST.
 
 > Os horários podem ser ajustados em razão do horário de verão.
+
+Um time Internacional que mistura jogadores da UE e da SA, com menos de quatro desses jogadores da UE, é tratado como um time sul-americano: mantém o horário padrão normal (§2.2.a), e o §2.4.d se aplica a ele.
 
 ### 2.3 Vantagem do Time Home
 
@@ -359,7 +361,7 @@ O time HOME pode propor uma localização alternativa de servidor aprovado pela 
 
 #### 2.4.b Internacional vs Internacional
 
-Em partidas entre times Internacionais (maioria de jogadores da UE/SA conforme a Regra 2.1), o time **HOME** seleciona a localização do servidor de jogo entre as seguintes localizações aprovadas pela KTP:
+Em partidas entre times Internacionais (quatro ou mais jogadores do roster sediados fora da América do Norte, conforme a Regra 2.1), o time **HOME** seleciona a localização do servidor de jogo entre as seguintes localizações aprovadas pela KTP:
 
 | Localização | Status |
 |----------|--------|
@@ -372,7 +374,7 @@ O time HOME pode propor uma localização alternativa de servidor aprovado pela 
 
 #### 2.4.c NA vs EU — Seleção de Servidor
 
-Em partidas entre um time norte-americano e um time europeu (maioria de jogadores da UE a leste de UTC -2 conforme a Regra 2.1), o **time NA** seleciona a localização do servidor de jogo entre as seguintes localizações aprovadas pela KTP, com prioridade para New York. **Isso se sobrepõe à escolha de servidor do time HOME conforme o §2.3.a, e à escolha de servidor por mapa conforme o §2.3.b** — o time NA seleciona para cada mapa da série, independentemente de qual time o escolheu. Junto com a escolha de lado do §2.4.e, isso compensa o horário de início padrão mais cedo que o §2.2.b concede ao time europeu:
+Em partidas entre um time norte-americano e um time europeu (quatro ou mais jogadores da UE no roster localizados a leste de UTC -2, conforme a Regra 2.2.b), o **time NA** seleciona a localização do servidor de jogo entre as seguintes localizações aprovadas pela KTP, com prioridade para New York. **Isso se sobrepõe à escolha de servidor do time HOME conforme o §2.3.a, e à escolha de servidor por mapa conforme o §2.3.b** — o time NA seleciona para cada mapa da série, independentemente de qual time o escolheu. Junto com a escolha de lado do §2.4.e, isso compensa o horário de início padrão mais cedo que o §2.2.b concede ao time europeu:
 
 | Localização | Status |
 |----------|--------|
@@ -389,7 +391,7 @@ O time NA pode propor uma localização alternativa de servidor aprovado pela KT
 
 #### 2.4.d NA vs SA — Seleção de Servidor
 
-Em partidas entre um time norte-americano e um time sul-americano (maioria de jogadores da SA a oeste de UTC -2), o time **HOME** seleciona a localização do servidor de jogo entre as seguintes localizações aprovadas pela KTP:
+Em partidas entre um time norte-americano e um time sul-americano (maioria de jogadores da SA a oeste de UTC -2, ou um time misto conforme o §2.2.b), o time **HOME** seleciona a localização do servidor de jogo entre as seguintes localizações aprovadas pela KTP:
 
 | Localização | Status |
 |----------|--------|
@@ -398,7 +400,7 @@ Em partidas entre um time norte-americano e um time sul-americano (maioria de jo
 
 Essas localizações oferecem uma latência de compromisso razoável para conexões sul-americanas.
 
-Aqui quem seleciona é o time **HOME**, diferentemente do §2.4.c. Isso é deliberado: a escolha de servidor e de lado que o §2.4.c/§2.4.e dão ao time NA existe para compensar o **horário de início mais cedo**, e um time sul-americano não recebe nenhum — o horário padrão das 15h00 do §2.2.b vale somente para times com maioria da UE a leste de UTC -2. Um time sul-americano é Internacional conforme o §2.1 e ainda assim joga no horário padrão, portanto não há nada a compensar.
+Aqui quem seleciona é o time **HOME**, diferentemente do §2.4.c. Isso é deliberado: a escolha de servidor e de lado que o §2.4.c/§2.4.e dão ao time NA existe para compensar o **horário de início mais cedo**, e um time sul-americano não recebe nenhum — o horário padrão das 15h00 do §2.2.b vale somente para times europeus. Um time sul-americano é Internacional conforme o §2.1 e ainda assim joga no horário padrão, portanto não há nada a compensar.
 
 O time HOME pode propor uma localização alternativa de servidor aprovado pela KTP não listada acima. A localização alternativa exige a aprovação do capitão do time adversário. Se o capitão adversário não aprovar, o time HOME deve escolher entre as localizações padrão listadas acima.
 
@@ -406,7 +408,7 @@ O time HOME pode propor uma localização alternativa de servidor aprovado pela 
 
 #### 2.4.e Escolha de Lado em NA vs EU
 
-Quando um time norte-americano joga contra um time europeu (maioria de jogadores da UE a leste de UTC -2 conforme a Regra 2.1), **o time NA sempre escolhe** em qual lado (Allies ou Axis) jogará primeiro, **sobrepondo-se à vantagem do time home definida na Regra 2.3.a**. Isso compensa a vantagem de agendamento que os times da UE recebem do horário padrão de partida mais cedo.
+Quando um time norte-americano joga contra um time europeu (quatro ou mais jogadores da UE no roster localizados a leste de UTC -2, conforme a Regra 2.2.b), **o time NA sempre escolhe** em qual lado (Allies ou Axis) jogará primeiro, **sobrepondo-se à vantagem do time home definida na Regra 2.3.a**. Isso compensa a vantagem de agendamento que os times da UE recebem do horário padrão de partida mais cedo.
 
 O time NA também seleciona o servidor conforme o §2.4.c, de modo que em uma partida NA vs EU **tanto o lado quanto o servidor ficam com o time NA**, em cada mapa, independentemente de qual time é HOME ou escolheu o mapa. Um time europeu não ganha nada por ser HOME nem por escolher um mapa; o que ele tem em troca é o horário de início padrão mais cedo, conforme o §2.2.b.
 

@@ -311,9 +311,11 @@ Four is a majority of the **six** a team fields (§2.10), which is where the thr
 Sunday at 9:00 PM Eastern Time (ET — US Eastern, observing daylight saving).
 
 #### 2.2.b International Default Time
-When one or both teams have majority EU players east of UTC -2, the default match time is Sunday at 3:00 PM Eastern Time (ET — US Eastern, observing daylight saving).
+When one or both teams are European (four or more rostered EU players located east of UTC -2), the default match time is Sunday at 3:00 PM Eastern Time (ET — US Eastern, observing daylight saving).
 
 > Times may adjust for daylight savings time.
+
+An International team that mixes EU and SA players, with fewer than four of those EU players, is treated as a South American team: it keeps the standard default time (§2.2.a), and §2.4.d applies to it.
 
 ### 2.3 Home Team Advantage
 
@@ -350,7 +352,7 @@ The HOME team may propose an alternate KTP-approved server location not listed a
 
 #### 2.4.b International vs International
 
-For matches between International teams (majority EU/SA players per Rule 2.1), the **HOME** team selects the game server location from the following KTP-approved locations:
+For matches between International teams (four or more rostered players based outside North America, per Rule 2.1), the **HOME** team selects the game server location from the following KTP-approved locations:
 
 | Location | Status |
 |----------|--------|
@@ -363,7 +365,7 @@ The HOME team may propose an alternate KTP-approved server location not listed a
 
 #### 2.4.c NA vs EU — Server Selection
 
-For matches between a North American team and a European team (majority EU players east of UTC -2 per Rule 2.1), the **NA team** selects the game server location from the following KTP-approved locations, with priority given to New York. **This overrides the home team's server choice under §2.3.a, and the per-map server choice under §2.3.b** — the NA team selects for every map of the series, whichever team picked it. Together with §2.4.e's side choice it offsets the earlier default kickoff §2.2.b gives the European team:
+For matches between a North American team and a European team (four or more rostered EU players located east of UTC -2, per Rule 2.2.b), the **NA team** selects the game server location from the following KTP-approved locations, with priority given to New York. **This overrides the home team's server choice under §2.3.a, and the per-map server choice under §2.3.b** — the NA team selects for every map of the series, whichever team picked it. Together with §2.4.e's side choice it offsets the earlier default kickoff §2.2.b gives the European team:
 
 | Location | Status |
 |----------|--------|
@@ -380,7 +382,7 @@ The NA team may propose an alternate KTP-approved server location not listed abo
 
 #### 2.4.d NA vs SA — Server Selection
 
-For matches between a North American team and a South American team (majority SA players west of UTC -2), the **HOME** team selects the game server location from the following KTP-approved locations:
+For matches between a North American team and a South American team (majority SA players west of UTC -2, or a mixed team under §2.2.b), the **HOME** team selects the game server location from the following KTP-approved locations:
 
 | Location | Status |
 |----------|--------|
@@ -389,7 +391,7 @@ For matches between a North American team and a South American team (majority SA
 
 These locations provide reasonable compromise latency for South American connections.
 
-The **HOME** team selects here, unlike §2.4.c. That is deliberate: the NA team's server and side choice in §2.4.c/§2.4.e exists to offset the **earlier kickoff time**, and a South American team does not receive one — §2.2.b's 3:00 PM default is for majority-EU teams east of UTC -2 only. A South American team is International under §2.1 and still plays at the standard time, so there is nothing to offset.
+The **HOME** team selects here, unlike §2.4.c. That is deliberate: the NA team's server and side choice in §2.4.c/§2.4.e exists to offset the **earlier kickoff time**, and a South American team does not receive one — §2.2.b's 3:00 PM default is for European teams only. A South American team is International under §2.1 and still plays at the standard time, so there is nothing to offset.
 
 The HOME team may propose an alternate KTP-approved server location not listed above. The alternate location requires the opposing team captain's approval. If the opposing captain does not approve, the HOME team must select from the standard locations listed above.
 
@@ -397,7 +399,7 @@ The HOME team may propose an alternate KTP-approved server location not listed a
 
 #### 2.4.e Side Selection for NA vs EU
 
-When a North American team plays against a European team (majority EU players east of UTC -2 per Rule 2.1), the **NA team always chooses** which side (Allies or Axis) to play on first, **overriding the home team advantage defined in Rule 2.3.a**. This offsets the scheduling advantage EU teams receive from the earlier default match time.
+When a North American team plays against a European team (four or more rostered EU players located east of UTC -2, per Rule 2.2.b), the **NA team always chooses** which side (Allies or Axis) to play on first, **overriding the home team advantage defined in Rule 2.3.a**. This offsets the scheduling advantage EU teams receive from the earlier default match time.
 
 The NA team also selects the server under §2.4.c, so in an NA vs EU match **both the side and the server sit with the NA team**, on every map, regardless of which team is HOME or picked the map. A European team gains neither by being HOME nor by picking a map; what it holds instead is the earlier default kickoff time under §2.2.b.
 
