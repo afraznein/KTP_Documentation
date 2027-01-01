@@ -28,8 +28,8 @@ it was made from. ktpleague.gg re-checks that on every render and warns readers 
 matches, so a translation that falls behind says so rather than quietly stating a superseded rule.
 
 **When you change `KTP Ruleset.md`:** update both translations and refresh the `source-sha256` in
-each (see below). A workflow opens a tracking issue on every push to `main` that touches the English
-ruleset, so the debt is recorded even when nobody remembers. Rule numbers (`2.7`, `§1.13`, `3.9.a`) are
+each (see below). A workflow opens a tracking issue when a push to `main` changes the English ruleset
+and a translation does not carry the new value, so the debt is recorded even when nobody remembers. Rule numbers (`2.7`, `§1.13`, `3.9.a`) are
 deliberately **not** translated — they are the citation anchors, and must stay identical in every
 language.
 

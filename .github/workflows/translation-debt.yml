@@ -145,6 +145,21 @@ jobs:
               | perl -0777 -pe 's/^\xEF\xBB\xBF//; s/\r\n/\n/g; s/\s+\z//' \
               | sha256sum | cut -d' ' -f1)"
 
+            # A change that landed with its translations owes nothing. A missing file
+            # or header counts as stale, so the issue is still filed.
+            stale=""
+            for lang in es pt; do
+              if ! git show "$AFTER:$stem.$lang.md" 2>/dev/null \
+                  | grep -F "source-sha256: $stamp" > /dev/null; then
+                stale="$stale $lang"
+              fi
+            done
+            if [ -z "$stale" ]; then
+              echo "${src} changed and both translations already match it: nothing is owed."
+              continue
+            fi
+            echo "${src} changed; not matching it yet:${stale}"
+
             {
               echo "\`$src\` changed on \`main\`, so its translations are now stale."
               echo
